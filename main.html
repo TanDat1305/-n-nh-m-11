@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>BÉ XINH SHOP</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="tye.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-success">
+  <a class="navbar-brand d-flex align-items-center" href="#">
+    <img src="ảnh/mainlogo.jpg" alt="Logo" width="80" height="80" class="me-2">
+    <span class="fs-2 fw-bold">Mỹ Phẩm Xinh</span>
+  </a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarNav">
+    <ul class="navbar-nav ms-auto">
+      <li class="nav-item"><a class="nav-link" href="dangnhap.html">Đăng nhập</a></li>
+      <li class="nav-item"><a class="nav-link" href="giohang.html">Giỏ hàng</a></li>
+      <li class="nav-item"><a class="nav-link" href="thanhtoan.html">Thanh toán</a></li>
+      <li class="nav-item"><a class="nav-link" href="lienhe.html">Liên hệ</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Banner -->
+<div class="bg-light py-2 text-center">
+  <strong>⚡ DEAL SỐC 25.6 - Chỉ từ 99K! ⚡</strong>
+</div>
+
+<!-- Main content -->
+<div class="container my-4">
+  <div class="row">
+    <!-- Sidebar -->
+    <aside class="col-md-3">
+      <h5 class="mb-3">Danh mục</h5>
+      <ul class="list-group">
+        <li class="list-group-item">Trang điểm mặt</li>
+        <li class="list-group-item">Son môi</li>
+        <li class="list-group-item">Dưỡng da</li>
+        <li class="list-group-item">Nước hoa</li>
+      </ul>
+    </aside>
+
+    <!-- Products -->
+    <main class="col-md-9">
+      <div class="d-flex justify-content-between mb-3">
+        <h5>Sản phẩm nổi bật</h5>
+        <select class="form-select w-auto">
+          <option selected>Bán chạy</option>
+          <option>Giá thấp đến cao</option>
+          <option>Giá cao đến thấp</option>
+        </select>
+      </div>
+
+      <div class="row g-4">
+        <!-- Product template -->
+        <!-- Nhân bản và chỉnh sửa thông tin theo từng sản phẩm -->
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="ảnh/Sữa Dưỡng Thể By The Doctor Ato Repair Lotion.jpg" class="card-img-top" alt="Sữa Dưỡng Thể">
+            <div class="card-body">
+              <h6 class="card-title">Sữa Dưỡng Thể By The Doctor Ato Repair Lotion</h6>
+              <p class="card-text"><strong>189.000đ</strong> <span class="text-decoration-line-through text-muted">359.000đ</span> <span class="badge bg-danger">-47%</span></p>
+              <button
+                class="btn btn-outline-success w-100 add-to-cart"
+                data-name="Sữa Dưỡng Thể By The Doctor Ato Repair Lotion"
+                data-price="189000"
+                data-image="ảnh/Sữa Dưỡng Thể By The Doctor Ato Repair Lotion.jpg">
+                Thêm vào giỏ
+              </button>
+            </div>
+          </div>
+        </div>
+        <!-- Lặp lại block trên cho các sản phẩm khác với thông tin thay đổi -->
+
+        <!-- Ví dụ thêm 1 sản phẩm khác -->
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="ảnh/GEL BEAUSKIN Dưỡng Đa Năng.jpg" class="card-img-top" alt="GEL BEAUSKIN">
+            <div class="card-body">
+              <h6 class="card-title">GEL BEAUSKIN Dưỡng Đa Năng</h6>
+              <p class="card-text"><strong>230.000đ</strong> <span class="text-decoration-line-through text-muted">300.000đ</span> <span class="badge bg-danger">-23%</span></p>
+              <button
+                class="btn btn-outline-success w-100 add-to-cart"
+                data-name="GEL BEAUSKIN Dưỡng Đa Năng"
+                data-price="230000"
+                data-image="ảnh/GEL BEAUSKIN Dưỡng Đa Năng.jpg">
+                Thêm vào giỏ
+              </button>
+            </div>
+          </div>
+        </div>
+        <!-- ...Thêm các sản phẩm khác tương tự... -->
+        <!-- Sản phẩm 1: Kem OSACHI 200K -->
+<div class="col-md-4">
+  <div class="card h-100">
+    <img src="ảnh/Kem OSACHI Dưỡng Trắng Chống Nắng Toàn Thân.jpg" class="card-img-top" alt="Kem OSACHI Dưỡng Trắng Chống Nắng Toàn Thân">
+    <div class="card-body">
+      <h6 class="card-title">Kem OSACHI Dưỡng Trắng Chống Nắng Toàn Thân</h6>
+      <p class="card-text"><strong>200.000đ</strong> <span class="text-decoration-line-through text-muted">256.000đ</span> <span class="badge bg-danger">-22%</span></p>
+      <button class="btn btn-outline-success w-100 add-to-cart"
+              data-name="Kem OSACHI Dưỡng Trắng Chống Nắng Toàn Thân"
+              data-price="200000"
+              data-image="ảnh/Kem OSACHI Dưỡng Trắng Chống Nắng Toàn Thân.jpg">
+        Thêm vào giỏ
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Sản phẩm 2: Kem OSACHI 189K -->
+<div class="col-md-4">
+  <div class="card h-100">
+    <img src="ảnh/Kem OSACHI Dưỡng Trắng Chống Nắng Toàn Thân.jpg" class="card-img-top" alt="Kem OSACHI Dưỡng Trắng Chống Nắng Toàn Thân">
+    <div class="card-body">
+      <h6 class="card-title">Kem OSACHI Dưỡng Trắng Chống Nắng Toàn Thân</h6>
+      <p class="card-text"><strong>189.000đ</strong> <span class="text-decoration-line-through text-muted">230.000đ</span> <span class="badge bg-danger">-18%</span></p>
+      <button class="btn btn-outline-success w-100 add-to-cart"
+              data-name="Kem OSACHI Dưỡng Trắng Chống Nắng Toàn Thân"
+              data-price="189000"
+              data-image="ảnh/Kem OSACHI Dưỡng Trắng Chống Nắng Toàn Thân.jpg">
+        Thêm vào giỏ
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Sản phẩm 3: NƯỚC HOA ETERNITY FOR MEN -->
+<div class="col-md-4">
+  <div class="card h-100">
+    <img src="ảnh/NƯỚC HOA ETERNITY FOR MEN.jpg" class="card-img-top" alt="NƯỚC HOA ETERNITY FOR MEN">
+    <div class="card-body">
+      <h6 class="card-title">NƯỚC HOA ETERNITY FOR MEN</h6>
+      <p class="card-text"><strong>222.000đ</strong> <span class="text-decoration-line-through text-muted">300.000đ</span> <span class="badge bg-danger">-26%</span></p>
+      <button class="btn btn-outline-success w-100 add-to-cart"
+              data-name="NƯỚC HOA ETERNITY FOR MEN"
+              data-price="222000"
+              data-image="ảnh/NƯỚC HOA ETERNITY FOR MEN.jpg">
+        Thêm vào giỏ
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Sản phẩm 4: Tẩy Da Chết Beauskin -->
+<div class="col-md-4">
+  <div class="card h-100">
+    <img src="ảnh/Tẩy Da Chết Tái Tạo Phục Hồi Da Beauskin Centella Cica.jpg" class="card-img-top" alt="Tẩy Da Chết Beauskin">
+    <div class="card-body">
+      <h6 class="card-title">Tẩy Da Chết Tái Tạo Phục Hồi Da Beauskin Centella Cica</h6>
+      <p class="card-text"><strong>150.000đ</strong> <span class="text-decoration-line-through text-muted">250.000đ</span> <span class="badge bg-danger">-40%</span></p>
+      <button class="btn btn-outline-success w-100 add-to-cart"
+              data-name="Tẩy Da Chết Beauskin Centella Cica"
+              data-price="150000"
+              data-image="ảnh/Tẩy Da Chết Tái Tạo Phục Hồi Da Beauskin Centella Cica.jpg">
+        Thêm vào giỏ
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Sản phẩm 5: Son lì Mastige -->
+<div class="col-md-4">
+  <div class="card h-100">
+    <img src="ảnh/Sữa Dưỡng Thể By The Doctor Ato Repair Lotion.jpg" class="card-img-top" alt="Son lì Mastige">
+    <div class="card-body">
+      <h6 class="card-title">Son lì Mastige</h6>
+      <p class="card-text"><strong>189.000đ</strong> <span class="text-decoration-line-through text-muted">259.000đ</span> <span class="badge bg-danger">-27%</span></p>
+      <button class="btn btn-outline-success w-100 add-to-cart"
+              data-name="Son lì Mastige"
+              data-price="189000"
+              data-image="ảnh/Sữa Dưỡng Thể By The Doctor Ato Repair Lotion.jpg">
+        Thêm vào giỏ
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Sản phẩm 6: KEM KAMEL Trẻ Da -->
+<div class="col-md-4">
+  <div class="card h-100">
+    <img src="ảnh/KEM KAMEL Trẻ Da Mặt Trắng Da.jpg" class="card-img-top" alt="KEM KAMEL Trẻ Da">
+    <div class="card-body">
+      <h6 class="card-title">KEM KAMEL Trẻ Da Mặt Trắng Da</h6>
+      <p class="card-text"><strong>280.000đ</strong> <span class="text-decoration-line-through text-muted">359.000đ</span> <span class="badge bg-danger">-22%</span></p>
+      <button class="btn btn-outline-success w-100 add-to-cart"
+              data-name="KEM KAMEL Trẻ Da Mặt Trắng Da"
+              data-price="280000"
+              data-image="ảnh/KEM KAMEL Trẻ Da Mặt Trắng Da.jpg">
+        Thêm vào giỏ
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Sản phẩm 7: KEM H+ Dưỡng Trắng -->
+<div class="col-md-4">
+  <div class="card h-100">
+    <img src="ảnh/KEM H+ Dưỡng Trắng Da Ngừa Lão Hóa Da.jpg" class="card-img-top" alt="KEM H+ Dưỡng Trắng Da">
+    <div class="card-body">
+      <h6 class="card-title">KEM H+ Dưỡng Trắng Da Ngừa Lão Hóa Da</h6>
+      <p class="card-text"><strong>320.000đ</strong> <span class="text-decoration-line-through text-muted">359.000đ</span> <span class="badge bg-danger">-11%</span></p>
+      <button class="btn btn-outline-success w-100 add-to-cart"
+              data-name="KEM H+ Dưỡng Trắng Da Ngừa Lão Hóa Da"
+              data-price="320000"
+              data-image="ảnh/KEM H+ Dưỡng Trắng Da Ngừa Lão Hóa Da.jpg">
+        Thêm vào giỏ
+      </button>
+    </div>
+  </div>
+</div>
+
+      </div>
+    </main>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center py-3">
+  &copy; 2025 Mỹ Phẩm Xinh
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Script thêm vào giỏ hàng -->
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const buttons = document.querySelectorAll('.add-to-cart');
+
+    buttons.forEach(button => {
+      button.addEventListener('click', function () {
+        const name = this.dataset.name;
+        const price = parseInt(this.dataset.price);
+        const image = this.dataset.image;
+
+        let cart = JSON.parse(localStorage.getItem('cart')) || [];
+        const existing = cart.find(item => item.name === name);
+
+        if (existing) {
+          existing.qty++;
+        } else {
+          cart.push({ name, price, image, qty: 1 });
+        }
+
+        localStorage.setItem('cart', JSON.stringify(cart));
+        alert('✅ Đã thêm vào giỏ hàng!');
+      });
+    });
+  });
+</script>
+
+</body>
+</html>

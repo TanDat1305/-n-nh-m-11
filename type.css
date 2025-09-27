@@ -1,0 +1,31 @@
+ .flash-sale-banner {
+  background-image: url("ảnh/anh_trang_chu.jpg"); /* Bạn đổi thành ảnh của bạn */
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.category-box {
+      background: #fff;
+      border-radius: 10px;
+      padding: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.05);
+      text-align: center;
+    }
+    .category-box img {
+      width: 60px;
+      height: 60px;
+      object-fit: contain;
+      margin-bottom: 8px;
+    }
+    .brand-logo {
+      height: 40px;
+      object-fit: contain;
+    }
+   
+
+
+
+
+    
